@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nathanwang26/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:nwang0005@gmail.com">nwang0005@gmail.com</a>
+  <a href="https://wang-nathan.github.io"><b>See my portfolio</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/nathanwang26/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:nwang0005@gmail.com">nwang0005@gmail.com</a>
 </p>
 
 ### Background
