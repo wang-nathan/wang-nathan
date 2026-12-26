@@ -1,13 +1,13 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wang-nathan/wang-nathan/main/assets/hero-dark.svg">
-    <img src="https://raw.githubusercontent.com/wang-nathan/wang-nathan/main/assets/hero-light.svg" width="100%" alt="From first sketch to shipped.">
+    <img src="https://raw.githubusercontent.com/wang-nathan/wang-nathan/main/assets/hero-light.svg" width="100%" alt="I make apps less annoying.">
   </picture>
 </p>
 
 <p align="center">
-  <b>I’m Nathan Wang, an Information Science, Systems, and Technology student at Cornell.</b><br>
-  I design and build interfaces, web apps, and AI projects.
+  <b>Hi, I’m Nathan. I study Information Science, Systems, and Technology at Cornell, with minors in Business and AI.</b><br>
+  I’ve been designing and coding interfaces since 2020.
 </p>
 
 <p align="center">
@@ -17,7 +17,9 @@
 ### Background
 
 **Cornell University** · Duffield College of Engineering · Class of 2030<br>
-I’m majoring in Information Science, Systems, and Technology, with minors in Business and AI. I’m also an Engineering Ambassador and a member of the Information Science Students Association.
+**Major:** Information Science, Systems, and Technology<br>
+**Minors:** Business and AI<br>
+I’m an Engineering Ambassador and a member of the Information Science Students Association.
 
 **Before Cornell** · Sierra Canyon School<br>
 I started designing and programming Roblox interfaces in 2020. At Sierra Canyon, I founded a hackathon and an AI club. I also studied AI, product design, economics, and Python for finance through summer programs at Wharton, Stanford, and UCLA.
