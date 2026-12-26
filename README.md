@@ -1,12 +1,12 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wang-nathan/wang-nathan/main/assets/hero-dark.svg">
-    <img src="https://raw.githubusercontent.com/wang-nathan/wang-nathan/main/assets/hero-light.svg" width="100%" alt="I make apps less annoying.">
+    <img src="https://raw.githubusercontent.com/wang-nathan/wang-nathan/main/assets/hero-light.svg" width="100%" alt="Hi, I’m Nathan. Come on in.">
   </picture>
 </p>
 
 <p align="center">
-  <b>Hi, I’m Nathan. I study Information Science, Systems, and Technology at Cornell, with minors in Business and AI.</b><br>
+  <b>I study Information Science, Systems, and Technology at Cornell, with minors in Business and AI.</b><br>
   I’ve been designing and coding interfaces since 2020.
 </p>
 
