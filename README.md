@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wang-nathan/wang-nathan/main/assets/hero-dark.svg">
-    <img src="https://raw.githubusercontent.com/wang-nathan/wang-nathan/main/assets/hero-light.svg" width="100%" alt="Hi, I’m Nathan. Come on in.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/wang-nathan/wang-nathan@7747d0324f0381a671f364886ee0406a6c9e5b5b/assets/hero-dark.svg">
+    <img src="https://cdn.jsdelivr.net/gh/wang-nathan/wang-nathan@7747d0324f0381a671f364886ee0406a6c9e5b5b/assets/hero-light.svg" width="100%" alt="Hi, I’m Nathan. Come on in.">
   </picture>
 </p>
 
@@ -34,7 +34,7 @@ GoRest is building an AI engine that turns 2D sketches into playable 3D levels. 
 
 <br>
 
-<img src="https://raw.githubusercontent.com/wang-nathan/wang-nathan/main/assets/ai.svg" width="100%" alt="AI, applied. A neural network with signals moving between its layers">
+<img src="https://cdn.jsdelivr.net/gh/wang-nathan/wang-nathan@7747d0324f0381a671f364886ee0406a6c9e5b5b/assets/ai.svg" width="100%" alt="AI, applied. A neural network with signals moving between its layers">
 
 ### 2026
 
@@ -75,6 +75,6 @@ I created a chatbot for teenagers who need support.
 **Languages:** Python, Java, C++, C#, and Lua
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wang-nathan/wang-nathan/main/assets/end-dark.svg">
-  <img src="https://raw.githubusercontent.com/wang-nathan/wang-nathan/main/assets/end-light.svg" width="100%" alt="Let’s build something.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/wang-nathan/wang-nathan@7747d0324f0381a671f364886ee0406a6c9e5b5b/assets/end-dark.svg">
+  <img src="https://cdn.jsdelivr.net/gh/wang-nathan/wang-nathan@7747d0324f0381a671f364886ee0406a6c9e5b5b/assets/end-light.svg" width="100%" alt="Let’s build something.">
 </picture>
