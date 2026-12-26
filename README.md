@@ -6,13 +6,21 @@
 </p>
 
 <p align="center">
-  <b>I’m Nathan Wang, a product designer and developer at Cornell.</b><br>
-  I currently design and test the product at Alygn and advise GoRest, an AI startup.
+  <b>I’m Nathan Wang, an Information Science, Systems, and Technology student at Cornell.</b><br>
+  I design and build interfaces, web apps, and AI projects.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nathanwang26/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:nwang0005@gmail.com">nwang0005@gmail.com</a>
 </p>
+
+### Background
+
+**Cornell University** · Duffield College of Engineering · Class of 2030<br>
+I’m majoring in Information Science, Systems, and Technology, with minors in Business and AI. I’m also an Engineering Ambassador and a member of the Information Science Students Association.
+
+**Before Cornell** · Sierra Canyon School<br>
+I started designing and programming Roblox interfaces in 2020. At Sierra Canyon, I founded a hackathon and an AI club. I also studied AI, product design, economics, and Python for finance through summer programs at Wharton, Stanford, and UCLA.
 
 ### Now
 
@@ -63,8 +71,6 @@ I created a chatbot for teenagers who need support.
 
 **Front end:** React, Redux, JavaScript, HTML, and Git<br>
 **Languages:** Python, Java, C++, C#, and Lua
-
-**Studying:** Information Science, Systems, and Technology at Cornell, with minors in Business and AI. Class of 2030.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wang-nathan/wang-nathan/main/assets/end-dark.svg">
